@@ -112,7 +112,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       plans={[
         { id: "starter", badge: "Essentials", price: "$300", subtitle: "Perfect for individual headshots or quick sessions.", buttons: [{ text: "Select Starter", href: "#contact" }], features: ["1 Hour Session", "5 Edited Photos", "Online Gallery"] },
-        { id: "pro", badge: "Popular", price: "$850", subtitle: "Best for editorial fashion and creative projects.", buttons: [{ text: "Select Pro", href: "#contact" }], features: ["3 Hour Session", "20 Edited Photos", "2 Locations", "Commercial Rights"] },
+        { id: "pro", badge: "Most Popular", price: "$850", subtitle: "Best for editorial fashion and creative projects.", buttons: [{ text: "Select Pro", href: "#contact" }], features: ["3 Hour Session", "20 Edited Photos", "2 Locations", "Commercial Rights"] },
         { id: "premium", badge: "Complete", price: "$2000", subtitle: "Ideal for wedding coverage and multi-day brand projects.", buttons: [{ text: "Select Premium", href: "#contact" }], features: ["Full Day Coverage", "100+ Edited Photos", "Full Digital Rights", "Custom Print Album"] },
       ]}
       title="Investment Packages"
